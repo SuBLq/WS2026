@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#126d91">
-<meta name="description" content="Боевая система Whiteout Survival: состав марша, типы войск, 12 боевых статов, ралли и гарнизон, чтение боевого отчёта и диагностика поражения.">
+<meta name="description" content="Как сравнить два отряда и найти причину поражения в боевом отчёте">
 <meta property="og:type" content="website">
 <meta property="og:title" content="БОЕВАЯ СИСТЕМА · Whiteout Survival">
-<meta property="og:description" content="Боевая система Whiteout Survival: состав марша, типы войск, 12 боевых статов, ралли и гарнизон, чтение боевого отчёта и диагностика поражения.">
+<meta property="og:description" content="Как сравнить два отряда и найти причину поражения в боевом отчёте">
 <title>БОЕВАЯ СИСТЕМА · Whiteout Survival</title>
 <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="../../manifest.webmanifest">
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../../assets/css/pages/guides-combat-combat-system.css?v=65a73a2073">
 <link rel="stylesheet" href="../../assets/css/interface.css?v=3ecc262c14">
 </head>
-<body data-root="../../" data-page-kind="guide" data-page-url="guides/combat/combat-system.html" data-search-index="../../assets/js/search-index.js?v=3706264547" data-catalog="../../assets/js/catalog-data.js?v=a180d1d8cb">
+<body data-root="../../" data-page-kind="guide" data-page-url="guides/combat/combat-system.html" data-search-index="../../assets/js/search-index.js?v=2ad27bb7e3" data-catalog="../../assets/js/catalog-data.js?v=c2e80e40b5">
 <a class="skip-link" href="#mainContent">Перейти к содержимому</a>
 <header class="site-top">
   <a class="site-brand" href="../../index.html" aria-label="Whiteout Survival — главная"><span class="site-brand-mark" aria-hidden="true">W</span><span>Whiteout<span class="brand-second"> Survival</span><small>справочник SuBL</small></span></a>
@@ -30,13 +30,13 @@
 </header>
 
 <main class="guide-wrap" id="mainContent">
-<section class="guide-hero has-game-icon"><img class="guide-title-icon" src="../../assets/icons/game/arena.png" alt="" width="48" height="48"><div class="eyebrow">🛡️ БОЙ И ГЕРОИ</div><h1>Боевая система</h1><p>Как собрать марш, сравнить реальные характеристики и понять боевой отчёт вместо гадания по общей мощности.</p><div class="hero-meta"><span class="pill">Марш</span><span class="pill">12 статов</span><span class="pill">Ралли / гарнизон</span><span class="pill">Боевой отчёт</span></div></section><div class="guide-actions"><a class="action-link" href="../../index.html#guides">← Все гайды</a><button class="action-link" data-favorite type="button" aria-pressed="false">☆ В избранное</button><button class="action-link" data-offline-save type="button" aria-label="Сохранить гайд офлайн">↓ Офлайн</button></div><aside class="callout guide-summary"><strong>Главное правило</strong><p><b>Мощь аккаунта ≠ сила конкретного боя.</b> В результат входят только те войска, герои, характеристики и бонусы, которые реально участвуют в этом марше, ралли или гарнизоне.</p><button type="button" class="text-button" data-copy-summary>Скопировать совет</button></aside>
+<section class="guide-hero has-game-icon"><img class="guide-title-icon" src="../../assets/icons/game/arena.png" alt="" width="48" height="48"><div class="eyebrow">🛡️ БОЙ И ГЕРОИ</div><h1>Боевая система</h1><p>Как сравнить два отряда и найти причину поражения в боевом отчёте</p><div class="hero-meta"><span class="pill">Марш</span><span class="pill">12 статов</span><span class="pill">Ралли / гарнизон</span><span class="pill">Боевой отчёт</span></div></section><div class="guide-actions"><a class="action-link" href="../../index.html#guides">← Все гайды</a><button class="action-link" data-favorite type="button" aria-pressed="false">☆ В избранное</button><button class="action-link" data-offline-save type="button" aria-label="Сохранить гайд офлайн">↓ Офлайн</button></div><aside class="callout guide-summary"><strong>Главное правило</strong><p>Начните с отчёта. Сравните численность отрядов и уровень войск, затем проверьте бонусы каждого типа. Общая мощь города не покажет, сколько пехоты встретило первый удар.</p><button type="button" class="text-button" data-copy-summary>Скопировать совет</button></aside>
 <div class="guide-toolbar"></div>
 <details class="toc"><summary>Содержание</summary><div class="toc-list"><a href="#power">0. Из чего состоит сила марша</a><a href="#troops">1. Три типа войск</a><a href="#march">2. Как собрать марш</a><a href="#stats">3. Четыре характеристики и 12 статов</a><a href="#sources">4. Откуда берутся статы</a><a href="#rally">5. Ралли и гарнизон</a><a href="#report">6. Как читать боевой отчёт</a><a href="#defeat">7. Почему можно проиграть при похожей численности</a><a href="#losses">8. Что реально видно по потерям</a></div></details>
 <article class="article">
 
 <section class="guide-block"><h2 id="power">0. Из чего состоит сила марша</h2>
-<p class="body-p">Удобнее мыслить не одной цифрой мощности, а пятью слоями. Если хотя бы один из них заметно проседает, красивый общий показатель аккаунта бой не спасёт.</p>
+<p class="body-p">Сравнивайте строки по очереди. Если отряды близки по численности, проверьте уровень войск, расстановку героев и действующие усиления.</p>
 <div class="combat-formula">
 <div class="formula-card"><div class="ico">🪖</div><b>Войска</b><span>количество, тир, вместимость</span></div>
 <div class="formula-card"><div class="ico">📈</div><b>Статы</b><span>атака, защита, смертоносность, здоровье</span></div>
@@ -61,7 +61,7 @@
 <div class="march-legend">
 <div class="legend-item"><i style="background:#ff3d48"></i><div><b>Красный — пресет и вместимость</b><span>Сохранённые формации, текущее и максимальное число войск.</span></div></div>
 <div class="legend-item"><i style="background:#ffd52d"></i><div><b>Жёлтый — три героя</b><span>Их экспедиционные статы, навыки и снаряжение участвуют в бою.</span></div></div>
-<div class="legend-item"><i style="background:#20d967"></i><div><b>Зелёный — конкретное число войск</b><span>Здесь вручную задаётся, сколько пехоты, копейщиков и стрелков реально отправится.</span></div></div>
+<div class="legend-item"><i style="background:#20d967"></i><div><b>Зелёный — конкретное число войск</b><span>Здесь вручную задаётся, сколько пехоты, копейщиков и стрелков отправится.</span></div></div>
 <div class="legend-item"><i style="background:#f442d3"></i><div><b>Розовый — итоговое соотношение</b><span>На примере — 50% / 20% / 30%.</span></div></div>
 </div>
 <aside class="callout"><strong>50 / 20 / 30 — отправная точка, а не закон</strong><p>Для обычного PvP это безопасный старт. Дальше состав корректируем по реальным отчётам: нужен ли более толстый фронт, больше урона или дополнительное давление копейщиков.</p></aside></section>
@@ -98,7 +98,7 @@
 <div class="rally-card attack"><h3>⚔️ Ралли</h3><ul><li>Основные боевые статы задаёт лидер ралли.</li><li>Три героя лидера участвуют как полноценный состав.</li><li>Участники прежде всего добавляют войска.</li><li>Из первых героев участников выбираются ограниченные первые экспедиционные навыки — поэтому позиция первого героя критична.</li></ul></div>
 <div class="rally-card defense"><h3>🛡️ Гарнизон</h3><ul><li>Войска нескольких участников образуют общую защиту.</li><li>Источник защитных статов определяется системой по сильнейшему подходящему участнику.</li><li>Остальные по-прежнему важны войсками и правильными первыми героями.</li><li>Сильный союзник способен резко поднять качество гарнизона даже в чужом объекте.</li></ul></div>
 </div>
-<aside class="callout"><strong>«Самый мощный герой» — не всегда правильный герой</strong><p>Для участника ралли или подкрепления часто важнее <b>первый экспедиционный навык</b>, чем общая цифра мощности героя. Практические составы и порядок пополнения вынесены в отдельный PvP-гайд.</p></aside>
+<aside class="callout"><strong>«Самый мощный герой» — не всегда правильный герой</strong><p>При вступлении в рейд важен первый экспедиционный навык героя, который стоит первым в вашем отряде. Из навыков участников в рейде действуют до четырёх. Приоритет получают навыки высокого уровня. Согласуйте первого героя с лидером.</p></aside>
 <div class="inline-links"><a href="pvp-objects.html">🩸 PvP за объекты</a><a href="../events/bear-hunt.html">🐻 Охота на медведя</a></div></section>
 <section class="guide-block"><h2 id="report">6. Как читать боевой отчёт</h2>
 <p class="body-p">Нормальный анализ идёт от общего к частному. Не начинаем с одного красного процента и не заканчиваем выводом «просто не повезло».</p>
@@ -108,7 +108,7 @@
 <div class="report-step"><span class="n">3</span><div><b>12 основных статов</b><p>Пехоте особенно смотрим здоровье/защиту; стрелкам и копейщикам — атаку/смертоносность.</p></div></div>
 <div class="report-step"><span class="n">4</span><div><b>Особые бонусы</b><p>Проверяем эффекты, которые не видны в обычной таблице характеристик.</p></div></div>
 <div class="report-step"><span class="n">5</span><div><b>Снаряжение и герои</b><p>Смотрим источник разницы: губернатор, экипировка героев, виджеты, поколение и прокачка.</p></div></div>
-<div class="report-step"><span class="n">6</span><div><b>Подробности навыков и финальные потери</b><p>Смотрим, сколько раз реально активировались навыки и чем закончился бой для каждого типа войск.</p></div></div>
+<div class="report-step"><span class="n">6</span><div><b>Подробности навыков и финальные потери</b><p>Смотрим, сколько раз активировались навыки и чем закончился бой для каждого типа войск.</p></div></div>
 </div>
 <div class="report-grid">
 <figure class="screen-card"><img alt="Обзор боевого отчёта с численностью и итогами боя" loading="lazy" src="../../assets/guides/combat-system/report-overview.webp" srcset="../../assets/guides/combat-system/report-overview-mobile.webp 720w, ../../assets/guides/combat-system/report-overview.webp 2040w" sizes="(max-width: 620px) calc(100vw - 64px), 800px" width="2040" height="2050" decoding="async"><figcaption><b>Обзор.</b> Здесь видно, сколько войск пришло и чем закончился бой.</figcaption></figure>
