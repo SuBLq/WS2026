@@ -1,9 +1,9 @@
 'use strict';
-const VERSION = '7aff8794e287';
+const VERSION = '9efd0e86f9e4';
 const SHELL_CACHE = 'wos-guide-shell-' + VERSION;
 const RUNTIME_CACHE = 'wos-guide-runtime-' + VERSION;
 const SAVED_CACHE = 'wos-guide-saved-v1';
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/icons/favicon.svg", "./assets/icons/icon-192.png", "./assets/icons/icon-512.png", "./assets/css/shell.css?v=7895bad57d", "./assets/css/content.css?v=759843efec", "./assets/css/interface.css?v=3ecc262c14", "./assets/js/theme.js?v=4299827f73", "./assets/js/search.js?v=abc984bc6b", "./assets/js/library.js?v=09cf33f0c5", "./assets/js/tables.js?v=4c7277d582", "./assets/js/offline.js?v=b87e685010", "./assets/js/app.js?v=f7850ce940", "./assets/js/catalog-data.js?v=c2e80e40b5"];
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/icons/favicon.svg", "./assets/icons/icon-192.png", "./assets/icons/icon-512.png", "./assets/css/shell.css?v=7895bad57d", "./assets/css/content.css?v=759843efec", "./assets/css/interface.css?v=3ecc262c14", "./assets/js/theme.js?v=4299827f73", "./assets/js/search.js?v=abc984bc6b", "./assets/js/library.js?v=09cf33f0c5", "./assets/js/tables.js?v=4c7277d582", "./assets/js/offline.js?v=b87e685010", "./assets/js/app.js?v=f7850ce940", "./assets/js/catalog-data.js?v=9dc4a642cf"];
 const scope = new URL('./', self.location.href);
 const scoped = url => url.origin === scope.origin && url.pathname.startsWith(scope.pathname);
 
