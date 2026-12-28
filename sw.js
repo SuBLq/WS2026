@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = 'ee8b5e240103';
+const VERSION = 'f1b9ef58ff39';
 const SHELL_CACHE = 'wos-guide-shell-' + VERSION;
 const RUNTIME_CACHE = 'wos-guide-runtime-' + VERSION;
 const SAVED_CACHE = 'wos-guide-saved-v1';
