@@ -342,6 +342,22 @@
     "js": []
   },
   {
+    "url": "guides/events/icefire-league.html",
+    "title": "ЛИГА ЗАВЕТОВ ОГНЕЛЬДА · Whiteout Survival",
+    "name": "ЛИГА ЗАВЕТОВ ОГНЕЛЬДА",
+    "description": "Как подготовить три формации, выйти из отбора и заработать боевые заветы даже после вылета",
+    "category": "События",
+    "icon": "🏆",
+    "kind": "guide",
+    "bodyAttrs": {},
+    "css": [
+      "assets/css/pages/icefire-league.css"
+    ],
+    "js": [
+      "assets/js/icefire-league.js"
+    ]
+  },
+  {
     "url": "guides/events/winter-siege.html",
     "title": "ЗИМНЯЯ ОСАДА · Whiteout Survival",
     "name": "ЗИМНЯЯ ОСАДА",

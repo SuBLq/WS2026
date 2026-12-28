@@ -13,7 +13,7 @@ from html_fragment import Node, Parser
 ROOT=Path(__file__).resolve().parents[1]
 PAGES=json.loads((ROOT/'content/pages.json').read_text(encoding='utf-8'))
 CATALOG=json.loads((ROOT/'content/catalog.json').read_text(encoding='utf-8'))
-ICONS={
+ICONS={'icefire-league':'arena',
     'pvp-objects':'fort','war-rules':'rally','combat-system':'arena','heroes':'heroes','hero-gear':'hero-gear',
     'hero-generations':'heroes','experts':'research','expert-generations':'research','arena-exploration':'arena',
     'lucky-wheel':'lucky-wheel','account-development':'furnace','shops-currencies':'shop','alliance-mobilization':'alliance',
