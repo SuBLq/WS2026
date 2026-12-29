@@ -86,7 +86,9 @@ async function testWorker() {
   });
   vm.runInContext(read('sw.js'), worker);
   let pending; handlers.install({ waitUntil: promise => { pending = promise; } }); await pending;
-  const shellName = [...cachesMap.keys()][0]; assert.equal(cachesMap.get(shellName).size, 16);
+  const shellName = [...cachesMap.keys()][0]; const shellUrls = [...cachesMap.get(shellName).keys()];
+  assert.equal(shellUrls.length, 18);
+  for (const ext of ['css','js']) assert.ok(shellUrls.some(url => url.includes('/reader.' + ext + '?v=')));
   async function request(url, mode = 'cors') {
     let response; handlers.fetch({ request: { url: 'https://example.test' + url, method: 'GET', mode }, respondWith: promise => { response = promise; } }); return response;
   }

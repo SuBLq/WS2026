@@ -142,8 +142,10 @@ def homepage():
 def page_html(page,content):
     root='../'*len(Path(page['url']).parent.parts);root=root.rstrip('/') or '.'
     css=['assets/css/shell.css','assets/css/content.css',*page.get('css',[]),'assets/css/interface.css']
+    if page['kind']=='guide':css.append('assets/css/reader.css')
     head='<script src="'+asset('assets/js/theme.js',root)+'"></script>\n'+'\n'.join('<link rel="stylesheet" href="'+asset(p,root)+'">' for p in css)
     scripts=['assets/js/search.js','assets/js/library.js','assets/js/tables.js','assets/js/offline.js','assets/js/app.js',*(['assets/js/calculator-math.js'] if page['kind']=='tool' else []),*page.get('js',[])]
+    if page['kind']=='guide':scripts.append('assets/js/reader.js')
     scripts='\n'.join('<script defer src="'+asset(p,root)+'"></script>' for p in scripts)
     extra=''
     if page['url']=='tools/research/index.html':extra='<button class="site-icon-btn" id="openHelp" type="button" aria-label="Открыть памятку">?</button><button class="site-icon-btn" id="saveProfile" type="button" aria-label="Сохранить профиль">✓</button>'
@@ -169,7 +171,7 @@ if __name__=='__main__':
     public=[ROOT/'index.html',*ROOT.glob('guides/**/*.html'),*ROOT.glob('tools/**/*.html'),*ROOT.glob('assets/**/*.js'),*ROOT.glob('assets/**/*.css'),*ROOT.glob('tools/**/*.js'),*ROOT.glob('tools/**/*.css')]
     digest=hashlib.sha256(b''.join(p.read_bytes() for p in sorted(public))).hexdigest()[:12]
     shell=['./','./index.html','./manifest.webmanifest','./assets/icons/favicon.svg','./assets/icons/icon-192.png','./assets/icons/icon-512.png']
-    shell += ['./'+p.as_posix()+'?v='+version(p.as_posix()) for p in [Path('assets/css/shell.css'),Path('assets/css/content.css'),Path('assets/css/interface.css'),*[Path('assets/js')/n for n in ['theme.js','search.js','library.js','tables.js','offline.js','app.js','catalog-data.js']]]]
+    shell += ['./'+p.as_posix()+'?v='+version(p.as_posix()) for p in [Path('assets/css/shell.css'),Path('assets/css/content.css'),Path('assets/css/interface.css'),Path('assets/css/reader.css'),Path('assets/js/reader.js'),*[Path('assets/js')/n for n in ['theme.js','search.js','library.js','tables.js','offline.js','app.js','catalog-data.js']]]]
     worker=(ROOT/'templates/sw.js').read_text(encoding='utf-8').replace('__VERSION__',digest).replace('__SHELL__',json.dumps(shell))
     write('sw.js',worker)
     print('Built',len(PAGES)+1,'pages; indexed',len(search),'materials; cache',digest)

@@ -1,9 +1,9 @@
 'use strict';
-const VERSION = 'e84439e30c16';
+const VERSION = 'c5241657fd38';
 const SHELL_CACHE = 'wos-guide-shell-' + VERSION;
 const RUNTIME_CACHE = 'wos-guide-runtime-' + VERSION;
 const SAVED_CACHE = 'wos-guide-saved-v1';
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/icons/favicon.svg", "./assets/icons/icon-192.png", "./assets/icons/icon-512.png", "./assets/css/shell.css?v=7895bad57d", "./assets/css/content.css?v=759843efec", "./assets/css/interface.css?v=3ecc262c14", "./assets/js/theme.js?v=4299827f73", "./assets/js/search.js?v=abc984bc6b", "./assets/js/library.js?v=09cf33f0c5", "./assets/js/tables.js?v=4c7277d582", "./assets/js/offline.js?v=b87e685010", "./assets/js/app.js?v=f7850ce940", "./assets/js/catalog-data.js?v=304e914610"];
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/icons/favicon.svg", "./assets/icons/icon-192.png", "./assets/icons/icon-512.png", "./assets/css/shell.css?v=7895bad57d", "./assets/css/content.css?v=759843efec", "./assets/css/interface.css?v=3ecc262c14", "./assets/css/reader.css?v=b5887ceffc", "./assets/js/reader.js?v=4a4d8addca", "./assets/js/theme.js?v=4299827f73", "./assets/js/search.js?v=abc984bc6b", "./assets/js/library.js?v=09cf33f0c5", "./assets/js/tables.js?v=4c7277d582", "./assets/js/offline.js?v=b87e685010", "./assets/js/app.js?v=f7850ce940", "./assets/js/catalog-data.js?v=304e914610"];
 const scope = new URL('./', self.location.href);
 const scoped = url => url.origin === scope.origin && url.pathname.startsWith(scope.pathname);
 
